@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learning</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+    <header role="banner">
+        <div class="header-inner">
+            <h1>Welcome to My Personal Website</h1>
+            <button class="menu-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open navigation menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav id="primary-navigation" class="primary-navigation" role="navigation" aria-label="Primary navigation">
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main role="main">
+        <section id="about">
+            <header>
+                <h2>About Me</h2>
+            </header>
+            <article>
+                <p>This is a personal website built with semantic HTML elements for better structure and accessibility.</p>
+            </article>
+        </section>
+
+        <section id="projects">
+            <header>
+                <h2>Projects</h2>
+                <div class="project-filter" role="group" aria-label="Project category filter">
+                    <button type="button" class="filter-button active" data-filter="all">All</button>
+                    <button type="button" class="filter-button" data-filter="web">Web</button>
+                    <button type="button" class="filter-button" data-filter="design">Design</button>
+                </div>
+            </header>
+            <div class="project-cards" aria-label="Project examples">
+                <article class="project-card" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=800&q=80" alt="Screenshot of a web design project" class="project-image" role="button" tabindex="0">
+                    <h3>Project One</h3>
+                    <p>A responsive web project built with modern layout patterns.</p>
+                </article>
+                <article class="project-card" data-category="design">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Screenshot of a design portfolio project" class="project-image" role="button" tabindex="0">
+                    <h3>Project Two</h3>
+                    <p>A visual design portfolio entry with polished branding.</p>
+                </article>
+                <article class="project-card" data-category="web">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Screenshot of a web application project" class="project-image" role="button" tabindex="0">
+                    <h3>Project Three</h3>
+                    <p>An interactive web application with reusable components.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="skills">
+            <header>
+                <h2>Skills</h2>
+            </header>
+            <article>
+                <p>Key skills I use to build web solutions:</p>
+                <ul>
+                    <li>HTML &amp; CSS</li>
+                    <li>JavaScript</li>
+                    <li>Responsive design</li>
+                    <li>Accessibility best practices</li>
+                </ul>
+            </article>
+        </section>
+
+        <section id="contact">
+            <header>
+                <h2 id="contact-heading">Contact Me</h2>
+            </header>
+            <article>
+                <form id="contact-form" aria-labelledby="contact-heading" novalidate>
+                    <div>
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required aria-describedby="name-error">
+                        <span class="error-message" id="name-error" aria-live="polite"></span>
+                    </div>
+                    <div>
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required aria-describedby="email-error">
+                        <span class="error-message" id="email-error" aria-live="polite"></span>
+                    </div>
+                    <div>
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="Write your message here" required aria-describedby="message-error"></textarea>
+                        <span class="error-message" id="message-error" aria-live="polite"></span>
+                    </div>
+                    <button type="submit">Send Message</button>
+                </form>
+            </article>
+        </section>
+    </main>
+
+    <div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="lightbox-title">
+        <div class="lightbox-backdrop"></div>
+        <div class="lightbox-content">
+            <h2 id="lightbox-title" class="visually-hidden">Project preview</h2>
+            <button class="lightbox-close" aria-label="Close image preview">&times;</button>
+            <img id="lightbox-image" src="" alt="Project preview image">
+            <p id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer role="contentinfo">
+        <p>Contact: email@example.com</p>
+        <p>&copy; 2026 My Personal Website</p>
+    </footer>
+</body>
+</html>
